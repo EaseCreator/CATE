@@ -1,0 +1,2 @@
+Dataset,Train Y0 (T=0),Train Y0 (T=1),Test CATE (Y1),Features,CATE FPR,CATE FNR
+Hierarchical M3,0.2674 ± 0.1341,6.0562 ± 11.2915,3.4477 ± 5.2407,19.8 ± 1.2,0.0013 ± 0.0010,0.0400 ± 0.0583
